@@ -1,0 +1,16 @@
+{
+  "name": "moodsense-ai-music-player",
+  "version": "1.0.0",
+  "description": "Real-time facial emotion detection & mood-based music dashboard powered by face-api.js and mood_songs_300.csv",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --use-system-ca server.js",
+    "dev": "node --use-system-ca --watch server.js",
+    "verify": "node scripts/verify.js",
+    "download-models": "node --use-system-ca scripts/download-models.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
